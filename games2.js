@@ -7,10 +7,6 @@ let gameState = "menu"; // menu, play, gameover
 let score = 0;
 let highScores = JSON.parse(localStorage.getItem("scores") || "[]");
 
-// --------------------------------------
-//   POPRAWIONE ŚCIEŻKI DO ASSETÓW
-// --------------------------------------
-
 const bg = new Image(); 
 bg.src = "assets/Flappy Bird/background-day.png";
 
@@ -30,7 +26,7 @@ const birdSprites = [
 const pipeImg = new Image(); 
 pipeImg.src = "assets/Flappy Bird/pipe-green.png";
 
-// DŹWIĘKI
+// dźwięki
 const sndWing = new Audio("assets/Flappy Bird/Sound Effects/wing.wav");
 const sndHit  = new Audio("assets/Flappy Bird/Sound Effects/hit.wav");
 const sndDie  = new Audio("assets/Flappy Bird/Sound Effects/die.wav");
